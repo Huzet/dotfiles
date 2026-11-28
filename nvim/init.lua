@@ -1,3 +1,6 @@
---  Entree point into config
-require 'custom.core.configs'
-require 'custom.core.lazy'
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
+
+require("options")
+require("plugins")
+require("keymaps")
