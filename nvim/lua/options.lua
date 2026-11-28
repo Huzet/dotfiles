@@ -28,3 +28,16 @@ opt.clipboard = "unnamedplus"
 opt.undofile = true
 opt.mouse = "a"
 opt.updatetime = 250
+
+-- Rounded corners
+opt.winborder = "rounded"
+opt.pumblend = 10
+
+-- On Yank highlight 
+vim.api.nvim_create_autocmd("TextYankPost", {
+    callback = function()
+        vim.hl.on_yank({
+            timeout = 150,
+        })
+    end,
+})

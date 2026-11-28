@@ -25,7 +25,7 @@ printf "%b""⠀
 "
 
 # Scripts
-export MY_CODE_DIR="$HOME/Documents/code"
+export MY_CODE_DIR="$HOME/Projects"
 export MY_NOTES_DIR="$HOME/Documents/notes_vault"
 export MY_DOTFILES="$HOME/dotfiles"
 
