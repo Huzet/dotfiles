@@ -35,5 +35,17 @@ vim.lsp.config("ts_ls", {
 })
 
 require("mason-lspconfig").setup({
+    ensure_installed = {
+        "lua_ls",
+        "pyright",
+        "clangd",
+        "rust_analyzer",
+        "ts_ls",
+        "jsonls",
+        "yamlls",
+        "bashls",
+        "marksman",
+        "jdtls",
+    },
     automatic_enable = true,
 })

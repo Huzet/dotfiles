@@ -46,6 +46,10 @@ map("n", "-", "<cmd>Oil<CR>", {
     desc = "Open parent directory",
 })
 
+map("n", "<leader>o", function()
+    require("oil").open(vim.fn.getcwd())
+end, { desc = "Open workspace directory" })
+
 -- Language servers
 map("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition" })
 map("n", "grr", telescope.lsp_references, { desc = "Go to references" })

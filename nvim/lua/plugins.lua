@@ -61,6 +61,8 @@ require("nvim-treesitter").install({
     "javascript",
     "typescript",
     "tsx",
+    "markdown",
+    "markdown_inline",
 })
 
 -- color scheme
