@@ -62,6 +62,9 @@ set -o vi
 
 bindkey -v
 
+# Increase the open file descriptor limit
+ulimit -n 8192
+
 # FZF
 bindkey '^R' history-incremental-search-backward
 

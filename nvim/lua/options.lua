@@ -1,42 +1,43 @@
-local opt = vim.opt
-
 -- Line numbers
-opt.number = true
-opt.relativenumber = true
+vim.opt.number = true
+vim.opt.relativenumber = true
 
 -- Indentation
-opt.tabstop = 4
-opt.shiftwidth = 4
-opt.expandtab = true
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.expandtab = true
 
 -- Search
-opt.ignorecase = true
-opt.smartcase = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
 
 -- Appearance
-opt.termguicolors = true
-opt.signcolumn = "yes"
-opt.cursorline = true
-opt.scrolloff = 8
+vim.opt.termguicolors = true
+vim.opt.signcolumn = "yes"
+vim.opt.cursorline = true
+vim.opt.scrolloff = 8
 
 -- Windows
-opt.splitright = true
-opt.splitbelow = true
+vim.opt.splitright = true
+vim.opt.splitbelow = true
 
 -- Editing
-opt.clipboard = "unnamedplus"
-opt.undofile = true
-opt.mouse = "a"
-opt.updatetime = 250
+vim.opt.clipboard = "unnamedplus"
+vim.opt.undofile = true
+vim.opt.mouse = "a"
+vim.opt.updatetime = 250
 
 -- Rounded corners
-opt.winborder = "rounded"
-opt.pumblend = 10
+vim.opt.winborder = "rounded"
+vim.opt.pumblend = 10
+
+vim.opt.wildoptions = "pum"
+vim.opt.wildmenu = true
 
 -- On Yank highlight 
 vim.api.nvim_create_autocmd("TextYankPost", {
     callback = function()
-        vim.hl.on_yank({
+        vim.hl.hl_op({
             timeout = 150,
         })
     end,

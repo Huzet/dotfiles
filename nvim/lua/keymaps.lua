@@ -39,7 +39,7 @@ map("n", "<leader>sd", telescope.diagnostics, { desc = "Search diagnostics" })
 
 -- File navigation
 map("n", "<leader>e", "<cmd>NvimTreeToggle<CR>", {
-    desc = "Toggle file explorer",
+    desc = "Toggle file [e]xplorer",
 })
 
 map("n", "-", "<cmd>Oil<CR>", {
@@ -48,7 +48,7 @@ map("n", "-", "<cmd>Oil<CR>", {
 
 map("n", "<leader>o", function()
     require("oil").open(vim.fn.getcwd())
-end, { desc = "Open workspace directory" })
+end, { desc = "Open workspace directory oil" })
 
 -- Language servers
 map("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition" })

@@ -27,7 +27,10 @@ require("gitsigns").setup({})
 require("lazydev").setup({})
 require("telescope").setup({})
 require("nvim-tree").setup({})
-require("oil").setup({})
+require("oil").setup({keymaps = {
+    ["<C-d>"] = "actions.preview_scroll_down",
+    ["<C-u>"] = "actions.preview_scroll_up",
+}})
 require("blink.cmp").setup({
     keymap = { preset = "default" },
     fuzzy = { implementation = "lua" },
